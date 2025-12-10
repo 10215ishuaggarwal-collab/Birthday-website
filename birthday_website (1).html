@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ANUUUU ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      text-align: center;
+      color: #333;
+    }
+    header {
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .gallery img, .gallery video {
+      width: 300px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .message-section {
+      padding: 40px;
+      background: #fff6f6;
+      margin: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    /* Floating hearts */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 999;
+    }
+    .heart {
+      position: absolute;
+      color: pink;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.7;
+    }
+    @keyframes floatUp {
+      0% {transform: translateY(100vh) scale(0.6); opacity: 0.2;}
+      50% {opacity: 1;}
+      100% {transform: translateY(-10vh) scale(1); opacity: 0;}
+    }
+
+    /* Slideshow */
+    .slideshow-container {
+      width: 90%;
+      max-width: 400px;
+      margin: auto;
+      position: relative;
+    }
+    .slide {
+      display: none;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .slide img, .slide video {
+      width: 100%;
+      border-radius: 15px;
+    }
+    .btns {
+      margin-top: 10px;
+    }
+    .btns button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #ff7aa2;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    .btns button:hover {
+      background: #ff4f8a;
+    }
+  </style>
+</head>
+<body>
+  <audio id="bgm" autoplay loop hidden>
+    <source src="music.mp3" type="audio/mp3">
+  </audio>
+  <header>
+    <h1>Happppppppyyyyyyy Birthdayyyyyyyyyy lovee😂🎉❤️</h1>
+    <p>  Enjoy krio ache se babu sad mat rhio, Love you!😘💕</p>
+  </header>
+
+  <section class="gallery" style="display:block; margin-bottom:30px;">
+    <div class="media-item" style="margin-bottom:20px;">
+      <img src="i1.jpeg" onerror="this.src='https://via.placeholder.com/350?text=Image+Not+Found'" style="width:90%; max-width:400px; border-radius:15px;" />
+    </div>
+
+    <div class="media-item" style="margin-bottom:20px;">
+      <img src="i2.jpeg" onerror="this.src='https://via.placeholder.com/350?text=Image+Not+Found'" style="width:90%; max-width:400px; border-radius:15px;" />
+    </div>
+
+    <div class="media-item" style="margin-bottom:20px;">
+      <img src="i5.jpeg" onerror="this.src='https://via.placeholder.com/350?text=Image+Not+Found'" style="width:90%; max-width:400px; border-radius:15px;" />
+    </div>
+</section>
+
+  <section class="message-section">
+    <h2>My Message For You 💌</h2>
+    <p>
+      You are the kind of friend who brings light even on the darkest days.
+      Thank you for every laugh, every memory, and every moment. I’m so lucky
+      to have you in my life. Wishing you all the happiness, success, and love
+      in the world. Keep smiling always! 💖(CRINGE NA ! CHATGPT KIYA HAI🤣🤣!!!!!)
+    </p>
+  </section>
+
+<div class="hearts" id="hearts"></div>
+
+<script>
+// Slideshow code removed — no slideshow elements present.
+
+// Floating hearts generator
+setInterval(()=>{
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '💖';
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.animationDuration = (4 + Math.random()*3) + 's';
+  document.getElementById('hearts').appendChild(heart);
+  setTimeout(()=> heart.remove(), 7000);
+}, 500);
+</script>
+  
+</body>
+</html>
